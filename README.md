@@ -9,3 +9,4 @@
 | 프로젝트 | 카테고리 | 한 줄 요약 | 문서 |
 |---|---|---|---|
 | [HikariCP](https://github.com/brettwooldridge/HikariCP) | Connection Pool | 락-프리 자료구조와 바이트코드 생성으로 오버헤드를 최소화한 초경량 JDBC 커넥션 풀 | [Architecture.md](HikariCP/Architecture.md) |
+| [Spring Data JPA](https://github.com/spring-projects/spring-data-jpa) | ORM / Repository | 리포지토리 인터페이스만 선언하면 프록시 조립으로 CRUD·동적 쿼리를 완성하는 JPA 추상화 계층 | [Architecture.md](spring-data-jpa/Architecture.md) |
