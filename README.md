@@ -10,3 +10,4 @@
 |---|---|---|---|
 | [HikariCP](https://github.com/brettwooldridge/HikariCP) | Connection Pool | 락-프리 자료구조와 바이트코드 생성으로 오버헤드를 최소화한 초경량 JDBC 커넥션 풀 | [Architecture.md](HikariCP/Architecture.md) |
 | [Spring Data JPA](https://github.com/spring-projects/spring-data-jpa) | ORM / Repository | 리포지토리 인터페이스만 선언하면 프록시 조립으로 CRUD·동적 쿼리를 완성하는 JPA 추상화 계층 | [Architecture.md](spring-data-jpa/Architecture.md) |
+| [Spring Data Redis](https://github.com/spring-projects/spring-data-redis) | Redis Client / Repository | Jedis/Lettuce를 단일 API로 추상화하고 트랜잭션·캐시·리포지토리 등 스프링 인프라에 Redis를 통합하는 계층 | [Architecture.md](spring-data-redis/Architecture.md) |
